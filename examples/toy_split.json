@@ -1,0 +1,14 @@
+{
+  "student_01": "train",
+  "student_02": "train",
+  "student_03": "train",
+  "student_04": "train",
+  "student_05": "train",
+  "student_06": "train",
+  "student_07": "train",
+  "student_08": "train",
+  "student_09": "validation",
+  "student_10": "validation",
+  "student_11": "test",
+  "student_12": "test"
+}
